@@ -17,13 +17,13 @@
   --color: var(--light-pink-2);
   --color-accent: var(--black);
   --color-title: var(--violet);
-  --color-button: var(--red); 
+  --color-button: var(--red);
   --color-button-hover: var(--dark-red);
 
   --background-color: var(--black);
   --background-color-accent: var(--red);
   --background-image-header: url(../images/cover-image-dark.png);
-  
+
   --font-family: 'IBM Plex mono';
   --font-size-text: 1.125rem;
   --font-size-header-title: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);

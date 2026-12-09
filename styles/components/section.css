@@ -29,7 +29,7 @@ ul.section-part__content {
   margin-block-end: var(--margin-block-end-part-title, 10px);
 }
 
-.section-part__title 
+.section-part__title
 .section-part__content:has(img) {
   display: flex;
   flex-direction: column;
@@ -70,7 +70,7 @@ ul.section-part__content {
   .section-part__content:has(.section-part__image) {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    grid-template-areas: 
+    grid-template-areas:
       "sunset sunset ice-cream"
       "tape   books  ice-cream"
       "tape   street street   "

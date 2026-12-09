@@ -38,7 +38,7 @@
   gap: 10px;
 }
 
-.header__theme-menu-button { 
+.header__theme-menu-button {
   --border: 1px solid var(--border-color);
   --border-color: transparent;
   border: var(--border);

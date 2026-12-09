@@ -4,7 +4,7 @@
   --decorated-text-line-height: inherit;
   --decorated-text-color: inherit;
   --decorated-text-shadow-position: 2px 2px;
-  
+
   --border: 1px solid currentColor;
   text-decoration: none;
 }
